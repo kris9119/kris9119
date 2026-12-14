@@ -1,6 +1,6 @@
 ### Hi, I'm Krishna 👋
 
-Performance engineer with 18 years of stress, load and capacity testing on large enterprise systems (Oracle Fusion HCM/Payroll/Financials, RAC, Exadata, OCI), now building and measuring AI systems: LLM inference performance, agents and evals.
+Performance engineer, now building and measuring AI systems: LLM inference performance, agents and evals.
 
 #### Performance engineering → AI
 
