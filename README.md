@@ -16,6 +16,7 @@ Performance engineer, now building and measuring AI systems: LLM inference perfo
 | Project | What it shows | Status |
 |---|---|---|
 | [project-template](https://github.com/kris9119/project-template) | Repo standard every project starts from | ✅ |
+| [C1 · LLM cost calculator](https://github.com/kris9119/c1-llm-cost-calculator) | $ per million tokens from measured tokens/s and GPU watts | ✅ |
 | M2 · LLM gateway | Routing, fallbacks and cost tracking in front of a local vLLM server | 🚧 next |
 | A3 · LLM inference benchmark lab | vLLM vs SGLang vs llama.cpp: TTFT, TPOT, p99 under load | 🔜 |
 
