@@ -2,11 +2,11 @@
 
 Performance engineer, now building and measuring AI systems: LLM inference performance, agents and evals.
 
-#### Performance engineering → AI
+#### Enterprise systems → AI
 
-| Performance engineering | Applied to AI |
+| Enterprise systems | Applied to AI |
 |---|---|
-| Load testing | Evals at scale |
+| Regression test suites | Evals on every change (golden sets) |
 | SLAs | Latency budgets (TTFT, TPOT, p99) |
 | AWR / ASH | Tracing (OpenTelemetry, Langfuse) |
 | Capacity planning | GPU sizing and cost per million tokens |
