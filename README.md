@@ -1,6 +1,6 @@
 ### Hi, I'm Krishna 👋
 
-Performance engineer, now building and measuring AI systems: LLM inference performance, agents and evals.
+Software engineer, now building and measuring AI systems: LLM inference performance, agents and evals.
 
 #### Enterprise systems → AI
 
